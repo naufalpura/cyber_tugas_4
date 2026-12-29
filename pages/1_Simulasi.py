@@ -350,5 +350,3 @@ else:
             mime="application/zip",
             type="primary",
         )
-
-    
